@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Color Changer</title>
+</head>
+
+<body>
+
+    <h1>Color Changer</h1>
+
+    <div id="box"></div>
+
+    <button onclick="changerCouleur()">
+        Change Color
+    </button>
+
+<style>
+
+#box{
+    width:200px;
+    height:200px;
+    background-color:blue;
+    margin-bottom:20px;
+}
+
+button{
+    padding:10px;
+}
+
+</style>
+
+<script>
+
+function changerCouleur(){
+
+    let couleurs = [
+        "red",
+        "blue",
+        "green",
+        "yellow",
+        "purple",
+        "orange",
+        "black",
+    ];
+
+    let nombre =
+    Math.floor(
+    Math.random()*couleurs.length
+    );
+
+    document
+    .getElementById("box")
+    .style
+    .backgroundColor =
+    couleurs[nombre];
+
+}
+
+</script>
+
+
+<head>
+
+<title>Color Changer</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Color Changer</h1>
+
+<div id="color-box"></div>
+
+<button id="change-color-btn">
+Change Color
+</button>
+
+</div>
+
+
+</body>
+
+</html>
+</body>
+
+</html>
